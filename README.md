@@ -1,10 +1,10 @@
-# Cambridge IGCSE 0606 Question 7 Investigation
+# Cambridge IGCSE Additional Mathematics 0606 Question 7 Investigation
 
 ## Overview
 
-This repository contains a mathematical investigation into Question 7 of the Cambridge IGCSE Additional Mathematics 0606 Paper 22 (February/March 2026).
+This repository contains a mathematical investigation into Question 7 of Cambridge IGCSE Additional Mathematics 0606 Paper 22 (February/March 2026).
 
-The project examines a discrepancy between the published mark scheme and the actual optimization problem given in the examination question.
+The work examines a discrepancy between the published mark scheme and the optimisation problem presented in the examination question.
 
 ## Authors
 
@@ -14,35 +14,21 @@ The project examines a discrepancy between the published mark scheme and the act
 
 ## Summary
 
-The investigation demonstrates that minimizing the hourly sailing cost does not necessarily minimize the total sailing cost for a fixed-distance journey.
+The investigation demonstrates that minimising the hourly sailing cost does not necessarily minimise the total sailing cost for a fixed-distance journey.
 
-Using calculus and optimization techniques, we derive the correct minimum value and compare the result with the value implied by the mark scheme.
+Using calculus and optimisation techniques, we derive the correct minimum value and contrast it with the value implied by the published mark scheme.
 
 ## Mathematical Topics
 
 - Differentiation
-- Optimization
+- Optimisation
 - Stationary Points
 - Second Derivative Test
 - Polynomial Factorisation
 
 ## Repository Contents
 
-- `IGCSE_0606_Solution.pdf` — Full mathematical investigation
-- `images/` — Supporting figures and graphs
-- `README.md`
-
-## Key Skills Demonstrated
-
-- Mathematical proof writing
-- Independent problem investigation
-- Technical writing
-- LaTeX typesetting
-- Critical analysis of published solutions
-
-## Status
-
-Completed
+- IGCSE_0606_Solution.pdf
 
 ## External Coverage
 
@@ -50,3 +36,16 @@ The investigation was later discussed publicly by Mind Your Decisions (Presh Tal
 
 Video:
 https://www.youtube.com/watch?v=IfxQksvpOkM
+
+## Skills Demonstrated
+
+- Mathematical proof writing
+- Critical analysis
+- Technical communication
+- LaTeX typesetting
+- Calculus-based optimisation
+
+## Status
+
+Completed
+
