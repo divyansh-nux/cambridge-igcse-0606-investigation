@@ -43,3 +43,10 @@ Using calculus and optimization techniques, we derive the correct minimum value 
 ## Status
 
 Completed
+
+## External Coverage
+
+The investigation was later discussed publicly by Mind Your Decisions (Presh Talwalkar).
+
+Video:
+https://www.youtube.com/watch?v=IfxQksvpOkM
